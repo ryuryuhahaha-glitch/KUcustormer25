@@ -1,0 +1,9 @@
+# 캠페인 산출물 (프로젝트별로 새로 생성)
+campaigns/
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

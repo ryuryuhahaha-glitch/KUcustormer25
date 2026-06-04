@@ -1,0 +1,44 @@
+---
+description: AI 광고 대행사 캠페인 제작 워크플로 — 팀 순서·산출물·통합 규칙
+alwaysApply: true
+---
+
+# AI 광고 대행사 워크플로
+
+## 팀 구성 (7명)
+
+| 순서 | 팀원 | 에이전트 | 동시 실행 | 산출물 |
+|------|------|----------|-----------|--------|
+| 1 | AE | ad-ae | ❌ | 01_ae_brief.md |
+| 2 | 카피라이터 | ad-copywriter | ❌ | 02_copy.md |
+| 3-1 | 이미지팀 | ad-image-team | ✅ | 03_image_ad.md |
+| 3-2 | 영상팀 | ad-video-team | ✅ | 04_video_ad.md |
+| 3-3 | 옥외팀 | ad-outdoor-team | ✅ | 05_outdoor_ad.md |
+| 3-4 | 혁신팀 | ad-creative-team | ✅ | 06_creative_ad.md |
+| 4 | 대표 | ad-ceo-review | ❌ | 07_review.md |
+| 5 | 통합 | (메인 에이전트) | — | 08_campaign_bible.md |
+
+## 실행 순서
+
+1. **AE** — 브랜드·목표·타겟 입력 → 기획서 완료 후 다음 단계
+2. **카피라이터** — AE 기획서 기반 카피 작성
+3. **제작 4팀 병렬** — ad-image-team, ad-video-team, ad-outdoor-team, ad-creative-team을 동시에 실행 (`is_background: true`)
+4. **대표 검수** — 6개 산출물 채점 (readonly, 수정 금지)
+5. **통합** — 50점 이상 통과 시 `08_campaign_bible.md`에 전체 캠페인 바이블 작성
+
+## 산출물 저장 위치
+
+모든 파일은 `campaigns/{캠페인명}/` 폴더에 저장한다.
+
+## 재작업
+
+대표 채점 50점 미만 시, 지적받은 팀만 해당 산출물을 수정하고 대표 재검수한다.
+
+## 캠페인 바이블 (08_campaign_bible.md)
+
+통과 후 통합본에 포함:
+- 캠페인 개요 (한 페이지 요약)
+- AE 기획서 핵심
+- 확정 카피
+- 매체별 광고 기획 요약 (이미지·영상·옥외·혁신)
+- 실행 체크리스트
